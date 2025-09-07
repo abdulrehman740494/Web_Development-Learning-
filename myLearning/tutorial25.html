@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box</title>
+    <style>
+        .container {
+            height: 544px;
+            width: 100%;
+            border: 2px solid black;
+            display: flex;
+            /* initialize the contaniner as a flex box */
+
+            /* prperties for fle container */
+
+
+            /* flex-direction: row; defautlt value of flex direction */
+
+
+            /* flex-direction: column; */
+            /* flex-direction: row-reverse; */
+             /* flex-wrap: wrap; defautlt value of flex direction is none */
+            /* flex-flow: row wrap;   (short cut method)   */
+
+
+            /* justify content horizontally */
+            /* justify-content: center; */
+            /* justify-content: space-between; */
+            /* justify-content: space-evenly; */
+            /* justify-content: space-around; */
+
+
+            /* align content vertically*/
+            /* align-items: center; */
+            /* align-items: flex-end;
+            align-items: flex-start;
+            align-items: stretch; */
+
+        }
+
+        .item {
+            width: 200px;
+            height: 200px;
+            background-color: tomato;
+            margin: 10px;
+            padding: 3px;
+            border: 2px solid rgb(210, 242, 2);
+        }
+
+        #items-1{
+            /* prperties for flex items */
+            /* jiska order bara hoga wo bad mn nazar ayga  */
+            /* order: 2; */
+            /* flex-grow: 2; */
+        }
+        #items-2{
+            /* flex-grow: 3;
+            flex-shrink: 2; */
+            flex-basis: 160px;
+            /* when flex direction is set to row it controls width */
+            /* when flex direction is set to column it controls height */
+        }
+        #items-3{
+           /* flex: 2 2 260px; */
+           align-self: flex-end;
+           align-self: flex-start;
+           align-self: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is flexbox </h1>
+    <div class="container">
+        <div class="item" id="items-1"> FIRST BOX</div>
+        <div class="item" id="items-2">SECOND BOX</div>
+        <div class="item" id="items-3">THIRD BOX</div>
+        <!-- <div class="item" id="items-4">FOURTH BOX</div> -->
+        <!-- <div class="item" id="items-5">FIFTH BOX</div> -->
+        <!-- <div class="item" id="items-6">SIXTH BOX</div> -->
+    </div>
+</body>
+
+</html>

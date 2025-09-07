@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More selectors</title>
+    <style>
+        h1{
+            background-color: #95df0a;
+            color: blueviolet;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* if p is inside li and li is inside div */
+        /* div li p{
+            color: rgb(0, 0, 0);
+            background-color: #e76c07;
+            font-style: italic;
+        } */
+
+        /* agr sirf p hai div k andr to uspr apply hoga ye format */
+        /* div > p{
+            color: rgb(0, 0, 0);
+            background-color: #e76c07;
+            font-style: italic;
+        } */
+
+        /* agr p div k bd hai to uspe ye apply hoga */
+        /* div+p{
+            color: wheat;
+            background-color: #dd0606;
+        } */
+
+    </style>
+</head>
+<body>
+    <h1>This is more about selectors</h1>
+    <div class="container">
+        <div class="row">
+            <p>This is a paragraph</p>
+        </div>
+        <p>This is another paragraph</p>
+        <ul>
+            <li class="item"><p>paragraph under li</p></li>
+            <li>Is pr apply nhin hoga qkay ye para mn ni hai</li>
+        </ul>
+    </div>
+    <p>This is outermost paragraph</p>
+</body>
+</html>

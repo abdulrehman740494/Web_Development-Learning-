@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS transitions</title>
+
+    <style>
+        body{
+            background-color: black;
+        }
+        #box{
+            color: white;
+            margin: 32px 40px;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            height: 200px;
+            width: 200px;
+            background-color: purple;
+            /* transition-property:background-color;
+            transition-duration: 1s;
+            transition-timing-function: ease-in-out ;
+            transition-delay: 2s; */
+
+            transition: all 1s ease-in-out .3s;
+        }
+
+        #box:hover{
+            background-color: rgb(36, 8, 101);
+            height: 400px;
+            width: 400px;
+            border-radius: 100px;
+            font-size: 35px;
+        }
+    </style>
+</head>
+<body>
+    <h1>THIS IS CSS TRANSITIONS</h1>
+    <div class="container">
+        <div id="box">
+            Apka Box ye raha
+        </div>
+    </div>
+</body>
+</html>
